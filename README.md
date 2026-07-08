@@ -1,0 +1,1 @@
+# Comparative-Study-on-Flexural-Performance-of-Different-Types-of-Folded-Slabs-Using-ABAQUS
